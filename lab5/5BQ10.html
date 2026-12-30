@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Room Booking</title>
+</head>
+<body>
+
+    <h2>Online Hotel Room Booking Form</h2>
+
+    <form>
+
+        <label>Guest Name:</label>
+        <input type="text" name="guest_name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone" required>
+        <br><br>
+
+        <label>Check-in Date:</label>
+        <input type="date" name="checkin" required>
+        <br><br>
+
+        <label>Check-out Date:</label>
+        <input type="date" name="checkout" required>
+        <br><br>
+
+        <label>Room Type:</label>
+        <select name="room_type">
+            <option>Select Room Type</option>
+            <option>Single Room</option>
+            <option>Double Room</option>
+            <option>Deluxe Room</option>
+            <option>Suite Room</option>
+        </select>
+        <br><br>
+
+        <label>Number of Guests:</label>
+        <input type="number" name="guests" min="1" max="10">
+        <br><br>
+
+        <label>Special Requests:</label>
+        <br>
+        <textarea name="requests" rows="4" cols="40"
+            placeholder="Enter your special requests here"></textarea>
+        <br><br>
+
+        <label>Payment Method:</label>
+        <br>
+        <input type="radio" name="payment" value="Cash"> Cash
+        <br>
+        <input type="radio" name="payment" value="Credit Card"> Credit Card
+        <br>
+        <input type="radio" name="payment" value="Online Payment"> Online Payment
+        <br><br>
+
+        <input type="submit" value="Book Room">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
