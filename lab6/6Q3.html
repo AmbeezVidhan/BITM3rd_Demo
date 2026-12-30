@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Form</title>
+</head>
+<body>
+
+    <h2>Online Job Application Form</h2>
+
+    <form enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            Full Name:
+            <input type="text" name="name" required>
+            <br><br>
+
+            Email:
+            <input type="email" name="email" required>
+            <br><br>
+
+            Phone:
+            <input type="tel" name="phone">
+            <br><br>
+
+            Address:
+            <textarea name="address" rows="3" cols="30"></textarea>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Educational Qualification</legend>
+
+            Highest Qualification:
+            <select name="qualification">
+                <option>Select Qualification</option>
+                <option>SEE</option>
+                <option>+2</option>
+                <option>Bachelor</option>
+                <option>Master</option>
+            </select>
+            <br><br>
+
+            Institution:
+            <input type="text" name="institution">
+            <br><br>
+
+            Passing Year:
+            <input type="number" name="year">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Work Experience</legend>
+
+            Experience:
+            <input type="number" name="experience" min="0">
+            Years
+            <br><br>
+
+            Previous Company:
+            <input type="text" name="company">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Skills</legend>
+
+            <input type="checkbox" name="skills" value="HTML"> HTML
+            <br>
+
+            <input type="checkbox" name="skills" value="CSS"> CSS
+            <br>
+
+            <input type="checkbox" name="skills" value="JavaScript"> JavaScript
+            <br><br>
+
+
+        </fieldset>
+
+        <br>
+
+        <label>Upload Resume:</label>
+        <input type="file" name="resume" accept=".pdf,.doc,.docx">
+        <br><br>
+
+        <fieldset>
+            <legend>Declaration</legend>
+
+            <input type="checkbox" name="declaration" required>
+            I declare that all the information provided is correct.
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Submit Application">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>

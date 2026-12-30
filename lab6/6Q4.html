@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Course Enrollment</title>
+</head>
+<body>
+
+    <h2>Online Course Enrollment Form</h2>
+
+    <form>
+
+        <label>Full Name:</label>
+        <input type="text" name="name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <br><br>
+
+        <label>Phone:</label>
+        <input type="tel" name="phone">
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob">
+        <br><br>
+
+        <label>Select Course:</label>
+        <select name="course">
+            <option>Select Course</option>
+            <option>Web Development</option>
+            <option>Java Programming</option>
+            <option>Python Programming</option>
+            <option>Graphic Design</option>
+        </select>
+        <br><br>
+
+        <label>Learning Mode:</label>
+        <br>
+        <input type="radio" name="mode" value="Online"> Online
+        <input type="radio" name="mode" value="Offline"> Offline
+        <br><br>
+
+        <label>Preferred Schedule:</label>
+        <br>
+        <input type="checkbox" name="schedule" value="Morning"> Morning
+        <br>
+        <input type="checkbox" name="schedule" value="Afternoon"> Afternoon
+        <br>
+        <input type="checkbox" name="schedule" value="Evening"> Evening
+        <br><br>
+
+        <label>Course Starting Date:</label>
+        <input type="date" name="start_date">
+        <br><br>
+
+        <label>Why do you want to join this course?</label>
+        <br>
+        <textarea name="reason" rows="5" cols="40"></textarea>
+        <br><br>
+
+        <input type="submit" value="Enroll Now">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
