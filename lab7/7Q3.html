@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multimedia Gallery Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #183153;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #23476b;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        section {
+            padding: 30px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #183153;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        figure {
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px gray;
+        }
+
+        figure img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        figcaption {
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        .media-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .media-box {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px gray;
+        }
+
+        audio, video {
+            width: 100%;
+        }
+
+        footer {
+            background-color: #183153;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 700px) {
+            .gallery,
+            .media-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 450px) {
+            .gallery,
+            .media-container {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1 style="font-size: 35px;">My Multimedia Gallery</h1>
+        <p>Explore Photos, Music and Videos</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#photos">Photo Gallery</a>
+        <a href="#audio">Audio Gallery</a>
+        <a href="#video">Video Gallery</a>
+    </nav>
+
+    <!-- Photo Gallery -->
+    <section id="photos">
+
+        <h2>Photo Gallery</h2>
+        <p>Explore beautiful photographs.</p>
+
+        <div class="gallery">
+
+            <figure>
+                <img src="lab7pic/mountain.jpg" alt="Mountain">
+                <figcaption>Mountain View</figcaption>
+            </figure>
+
+            <figure>
+                <img src="lab7pic/lake.jpg" alt="Lake">
+                <figcaption>Beautiful Lake</figcaption>
+            </figure>
+
+            <figure>
+                <img src="lab7pic/nature.jpg" alt="Nature">
+                <figcaption>Green Nature</figcaption>
+            </figure>
+
+            <figure>
+                <img src="lab7pic/ocean.avif" alt="Ocean">
+                <figcaption>Blue Ocean</figcaption>
+            </figure>
+
+            <figure>
+                <img src="lab7pic/forest.jpg" alt="Forest">
+                <figcaption>Deep Forest</figcaption>
+            </figure>
+
+            <figure>
+                <img src="lab7pic/beach.jpg" alt="Beach">
+                <figcaption> Beach</figcaption>
+            </figure>
+
+        </div>
+    </section>
+
+    <!-- Audio Gallery -->
+    <section id="audio">
+
+        <h2>Audio Gallery</h2>
+
+        <div class="media-container">
+
+            <div class="media-box">
+                <h3>Audio Track 1</h3>
+
+                <audio controls>
+                    <source src="lab7audio/Colossal.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+
+            <div class="media-box">
+                <h3>Audio Track 2</h3>
+
+                <audio controls autoplay muted loop>
+                    <source src="lab7audio/upinair.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Video Gallery -->
+    <section id="video">
+
+        <h2>Video Gallery</h2>
+
+        <div class="media-container">
+
+            <div class="media-box">
+                <h3>Video 1</h3>
+
+                <video controls>
+                    <source src="lab7video/incursion.mov" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="media-box">
+                <h3>Video 2</h3>
+
+                <video controls autoplay muted loop>
+                    <source src="lab7video/solo travel.mov" type="video/mp4">
+                </video>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Multimedia Gallery. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

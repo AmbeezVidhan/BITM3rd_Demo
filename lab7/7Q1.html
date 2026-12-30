@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Photo Gallery</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #183153;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+
+        figure {
+            background-color: white;
+            padding: 10px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 8px gray;
+        }
+
+        figure img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        figcaption {
+            padding: 10px;
+            font-weight: bold;
+            color: #183153;
+        }
+
+        figure:hover {
+            transform: scale(1.04);
+        }
+
+        @media (max-width: 700px) {
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 450px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 style="font-size: 35px;">My Photo Gallery</h1>
+
+    <div class="gallery">
+
+        <figure>
+            <img src="lab7pic/mountain.jpg" alt="Mountain">
+            <figcaption>Beautiful Mountain</figcaption>
+        </figure>
+
+        <figure>
+            <img src="lab7pic/lake.jpg" alt="Lake">
+            <figcaption>Peaceful Lake</figcaption>
+        </figure>
+
+        <figure>
+            <img src="lab7pic/nature.jpg" alt="Nature">
+            <figcaption>Green Nature</figcaption>
+        </figure>
+
+        <figure>
+            <img src="lab7pic/landscape.jpeg" alt="Landscape">
+            <figcaption>Natural Landscape</figcaption>
+        </figure>
+
+        <figure>
+            <img src="lab7pic/ocean.avif" alt="Ocean">
+            <figcaption>Beautiful Ocean</figcaption>
+        </figure>
+
+        <figure>
+            <img src="lab7pic/forest.jpg" alt="Forest">
+            <figcaption>Deep Forest</figcaption>
+        </figure>
+
+        <figure>
+            <img src="lab7pic/snow mountain.jpg" alt="Snow Mountain">
+            <figcaption>Snow Covered Mountain</figcaption>
+        </figure>
+
+        <figure>
+            <img src="lab7pic/beach.jpg" alt="Beach">
+            <figcaption>Beautiful Beach</figcaption>
+        </figure>
+
+    </div>
+
+</body>
+</html>
